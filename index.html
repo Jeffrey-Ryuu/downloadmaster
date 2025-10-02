@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DownloadMaster | Téléchargement et outils de conversion</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; }
+        body { background: linear-gradient(135deg, #0f172a 0%, #1e293b 50%, #334155 100%); color: #e2e8f0; min-height: 100vh; }
+        .gradient-text { background: linear-gradient(90deg, #6366f1, #8b5cf6, #ec4899); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+        .card-glass { background: rgba(255, 255, 255, 0.05); backdrop-filter: blur(10px); border-radius: 16px; border: 1px solid rgba(255, 255, 255, 0.1); box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2); }
+        .tool-card { transition: all 0.3s ease; cursor: pointer; }
+        .tool-card:hover { transform: translateY(-5px); box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3); border-color: rgba(99, 102, 241, 0.3); }
+        .fade-in { animation: fadeIn 0.8s ease-in; }
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col">
+    <!-- Header -->
+    <header class="py-6 px-4 md:px-8 sticky top-0 z-10 bg-slate-900/80 backdrop-blur-md">
+        <div class="container mx-auto flex justify-between items-center">
+            <div class="flex items-center space-x-3">
+                <div class="w-10 h-10 rounded-full bg-gradient-to-r from-purple-500 to-indigo-600 flex items-center justify-center">
+                    <i class="fas fa-tools text-white"></i>
+                </div>
+                <div>
+                    <h1 class="text-2xl font-bold gradient-text">DownloadMaster</h1>
+                    <p class="text-xs text-gray-400">Tous vos outils en un seul endroit</p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="py-20 px-4 md:px-8 fade-in">
+        <div class="container mx-auto text-center max-w-4xl">
+            <h1 class="text-4xl md:text-6xl font-bold mb-6">
+                <span class="gradient-text">Téléchargement</span> et <span class="gradient-text">Conversion</span>
+            </h1>
+            <p class="text-xl text-gray-300 mb-10">Accédez à tous les outils essentiels pour télécharger, convertir et gérer vos fichiers multimédias.</p>
+        </div>
+    </section>
+
+    <!-- Outils Principaux -->
+    <section class="py-16 px-4 md:px-8">
+        <div class="container mx-auto max-w-7xl">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-16">Outils de Conversion</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+                <!-- Outil 1 -->
+                <div class="tool-card card-glass p-6 rounded-xl">
+                    <div class="flex flex-col items-center text-center">
+                        <div class="w-16 h-16 rounded-full bg-gradient-to-r from-red-500 to-pink-600 flex items-center justify-center mb-4">
+                            <i class="fab fa-youtube text-white text-2xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-2">YouTube → MP3</h3>
+                        <p class="text-gray-300 text-sm mb-4">Convertir YouTube en audio MP3</p>
+                        <a href="https://ytmp3.cc" target="_blank" class="w-full bg-red-500 hover:bg-red-600 text-white py-2 px-4 rounded-lg transition-colors">
+                            Utiliser
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Outil 2 -->
+                <div class="tool-card card-glass p-6 rounded-xl">
+                    <div class="flex flex-col items-center text-center">
+                        <div class="w-16 h-16 rounded-full bg-gradient-to-r from-blue-500 to-cyan-600 flex items-center justify-center mb-4">
+                            <i class="fas fa-video text-white text-2xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-2">YouTube → MP4</h3>
+                        <p class="text-gray-300 text-sm mb-4">Télécharger YouTube en MP4</p>
+                        <a href="https://y2mate.com" target="_blank" class="w-full bg-blue-500 hover:bg-blue-600 text-white py-2 px-4 rounded-lg transition-colors">
+                            Utiliser
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Ajoutez les autres outils ici -->
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="py-16 px-4 md:px-8 bg-slate-800/30">
+        <div class="container mx-auto max-w-4xl">
+            <div class="card-glass p-8 rounded-2xl text-center">
+                <h2 class="text-3xl font-bold mb-8">À propos</h2>
+                <div class="flex flex-col items-center gap-4 mb-8">
+                    <div class="w-24 h-24 rounded-full bg-gradient-to-r from-purple-500 to-indigo-600 flex items-center justify-center text-white text-2xl font-bold">
+                        EM
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-bold">Emmanuel Gloire Mambouana</h3>
+                        <p class="text-gray-300">Développeur Full Stack & Designer UI/UX</p>
+                        <a href="mailto:mcjeffreymanu17@gmail.com" class="text-purple-400 hover:text-purple-300">
+                            mcjeffreymanu17@gmail.com
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="mt-auto py-8 px-4 md:px-8 border-t border-gray-800 text-center">
+        <div class="container mx-auto">
+            <p class="text-gray-400">Conçu par Emmanuel Gloire Mambouana</p>
+            <p class="text-gray-500 text-sm mt-2">© 2023 DownloadMaster</p>
+        </div>
+    </footer>
+
+    <script>
+        // Animation simple
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('fade-in');
+                }
+            });
+        });
+
+        document.querySelectorAll('.card-glass').forEach((el) => {
+            observer.observe(el);
+        });
+    </script>
+</body>
+</html>
